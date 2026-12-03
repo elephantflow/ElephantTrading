@@ -7048,5 +7048,19 @@
     "cny_per_jpy": 0.041683,
     "cny_per_gbp": 8.708,
     "xauusd_cny_g": null
+  },
+  {
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03 22:48 (北京)",
+    "xauusd": null,
+    "dxy": 104.804,
+    "eurusd": 1.0856,
+    "usdjpy": 161.36,
+    "gbpusd": 1.30191,
+    "cny_per_usd": 6.7052,
+    "cny_per_eur": 7.2447,
+    "cny_per_jpy": 0.041668,
+    "cny_per_gbp": 8.6993,
+    "xauusd_cny_g": null
   }
 ]
