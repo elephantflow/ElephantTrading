@@ -7415,16 +7415,16 @@
   },
   {
     "date": "2026-12-29",
-    "updatedAt": "2026-12-29 08:35 (北京)",
+    "updatedAt": "2026-12-29 17:17 (北京)",
     "xauusd": null,
     "dxy": 106.361,
     "eurusd": 1.0677,
     "usdjpy": 162.57,
     "gbpusd": 1.2781,
-    "cny_per_usd": 6.7017,
-    "cny_per_eur": 7.1628,
-    "cny_per_jpy": 0.04135,
-    "cny_per_gbp": 8.5586,
+    "cny_per_usd": 6.7002,
+    "cny_per_eur": 7.1413,
+    "cny_per_jpy": 0.041174,
+    "cny_per_gbp": 8.5492,
     "xauusd_cny_g": null
   }
 ]
